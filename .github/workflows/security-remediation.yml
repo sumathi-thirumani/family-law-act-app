@@ -99,7 +99,7 @@ jobs:
       llm_enabled: ${{ inputs.llm_grouping_enabled }}
       llm_grouping_enabled: ${{ inputs.llm_grouping_enabled }}
       llm_verification_suggestions_enabled: false
-      # python_version: ${{ inputs.python_version }}
-      # node_version: ${{ inputs.node_version }}
+      python_version: 3.10
+      node_version: 12
       # dotnet_version: ${{ inputs.dotnet_version }}
       # yarn_version: ${{ inputs.yarn_version }}
